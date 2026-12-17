@@ -21,6 +21,7 @@ for (const dependency of [
     assert.ok(satisfies('0.2.3-alpha.2', range), '0.2.3-alpha.2 supplies admitted WebServer Peers and must install without an unmet peer');
     assert.ok(satisfies('0.2.3-alpha.4', range), '0.2.3-alpha.4 must install without an unmet peer');
     assert.ok(satisfies('0.2.3', range), '0.2.3 stable must install without an unmet peer');
+    assert.ok(satisfies('0.3.0-rc.3', range), '0.3.0-rc.3 is the current DSH runtime and must install without an unmet peer');
     assert.ok(satisfies(pkg.devDependencies[dependency], range), 'typecheck must use a declared compatible Host');
     assert.equal(satisfies('0.2.0-rc.2', range), false, 'older unverified request-admission APIs must not be advertised');
     assert.equal(satisfies('0.2.3-alpha.1', range), false, '0.2.3-alpha.1 transitional auth surface must not be advertised');
